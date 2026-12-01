@@ -1,0 +1,6 @@
+# One hostname or IP address per line (lines starting with # are ignored)
+localhost
+127.0.0.1
+# ws-gaming-01.local
+# ws-gaming-02.local
+# srv-pxe-01.local

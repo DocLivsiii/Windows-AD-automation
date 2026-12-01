@@ -1,0 +1,4 @@
+FirstName,LastName,SamAccountName,Department,Title,OU,Groups
+Alex,Mercer,amercer,IT Operations,Head-Techician,"OU=IT,OU=Staff,DC=corp,DC=example,DC=local",GRP-Helpdesk;GRP-VPN-Users
+Elena,Sokolova,esokolova,Quality Assurance,QA Engineer,"OU=QA,OU=Staff,DC=corp,DC=example,DC=local",GRP-QA-Team;GRP-VPN-Users
+Marcus,Vance,mvance,Infrastructure,Junior Systems Administrator,"OU=IT,OU=Staff,DC=corp,DC=example,DC=local",GRP-SysAdmins;GRP-Server-Operators
